@@ -1,6 +1,6 @@
 dependencies:
 - name: arcane-crd
   repository: oci://ghcr.io/sneaksanddata/helm
-  version: v0.0.11-2-gbc39d07
-digest: sha256:3c44db866bf1eb2c702f0b97ae9d5da893762b92e1361760a29166b8ce0edb9a
-generated: "2026-12-14T11:13:52.81334+01:00"
+  version: v0.0.11-3-g1df2272
+digest: sha256:eba4bb8bc980ea3f08cafb1447b1864abc84423e81fff9db54b987ce2a821a9d
+generated: "2026-12-14T12:23:16.074117+01:00"
