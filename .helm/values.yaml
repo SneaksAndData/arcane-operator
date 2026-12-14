@@ -32,6 +32,17 @@ serviceAccount:
   # If not set and create is true, a name is generated using the fullname template
   name: ""
 
+### Role Based Access Control configuration
+rbac:
+
+  # This parameter determines whether role binding resources need to be created.
+  # If you have any roles in your configuration set to 'true', then this parameter for creating role binding resources
+  # should also be set to 'true'.
+  clusterRoleBindings:
+    additionalLabels: {}
+    additionalAnnotations: {}
+    create: true
+
 # Additional labels for the deployment and pods
 additionalLabels: {}
 # Example:
